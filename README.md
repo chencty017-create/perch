@@ -19,12 +19,17 @@ event. Move the pointer onto it and it opens into pages.
 | Mirror | The camera, for a quick look. |
 | Claude | Claude Code sessions running on this Mac. The tab appears when Claude Code is installed. |
 
+**Settings › Look** sets the island's background colour, its text colour and its type (sans serif or
+serif). A colour is chosen in the system's palette or picked from anywhere on the screen with the pipette.
+
+![Look](shots/look.png)
+
 On a display without a notch Perch is a small tab at the top edge. Opening Perch again from Launchpad or
 Spotlight brings the same pages up as a window.
 
 ## Install
 
-1. Download `Perch-0.7.dmg` from [Releases](../../releases/latest), open it, drag Perch into Applications.
+1. Download `Perch-0.8.dmg` from [Releases](../../releases/latest), open it, drag Perch into Applications.
 2. Open Perch. macOS holds it back the first time, because this copy is not notarized by Apple. Press
    Done, then go to **System Settings › Privacy & Security**, scroll down and press **Open Anyway**. Open
    Perch again. This is needed once.
