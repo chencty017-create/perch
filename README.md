@@ -29,7 +29,7 @@ Spotlight brings the same pages up as a window.
 
 ## Install
 
-1. Download `Perch-0.8.dmg` from [Releases](../../releases/latest), open it, drag Perch into Applications.
+1. Download `Perch-0.8.1.dmg` from [Releases](../../releases/latest), open it, drag Perch into Applications.
 2. Open Perch. macOS holds it back the first time, because this copy is not notarized by Apple. Press
    Done, then go to **System Settings › Privacy & Security**, scroll down and press **Open Anyway**. Open
    Perch again. This is needed once.
