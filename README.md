@@ -19,8 +19,15 @@ event. Move the pointer onto it and it opens into pages.
 | Mirror | The camera, for a quick look. |
 | Claude | Claude Code sessions running on this Mac. The tab appears when Claude Code is installed. |
 
+**Expand**, at the top right of the Dashboard and of Today, opens the page taller with more on it: the
+Dashboard's tiles with playback controls, the day's apps and more reminders, Today with the coming week
+under the day. **Compact** goes back.
+
+![Dashboard, expanded](shots/dashboard-expanded.png)
+
 **Settings › Look** sets the island's background colour, its text colour and its type (sans serif or
 serif). A colour is chosen in the system's palette or picked from anywhere on the screen with the pipette.
+The part the notch covers stays black, on the display and in a screenshot.
 
 ![Look](shots/look.png)
 
@@ -29,13 +36,18 @@ Spotlight brings the same pages up as a window.
 
 ## Install
 
-1. Download `Perch-0.8.1.dmg` from [Releases](../../releases/latest), open it, drag Perch into Applications.
+1. Download [Perch.zip](../../releases/latest/download/Perch.zip). Safari unpacks it by itself; otherwise
+   open the zip. Perch is then in Downloads.
 2. Open Perch. macOS holds it back the first time, because this copy is not notarized by Apple. Press
    Done, then go to **System Settings › Privacy & Security**, scroll down and press **Open Anyway**. Open
    Perch again. This is needed once.
 
-   The same from Terminal: `xattr -dr com.apple.quarantine /Applications/Perch.app`
-3. From then on Perch opens with the Mac by itself. **Settings › At login** switches that off.
+   The same from Terminal: `xattr -dr com.apple.quarantine ~/Downloads/Perch.app`
+3. Perch moves itself into Applications and opens from there. The download is not needed afterwards.
+4. From then on Perch opens with the Mac by itself. **Settings › At login** switches that off.
+
+The files on the pages of older versions are disk images. They hold this same version: open the image, open
+Perch in it, and Perch moves itself into Applications in the same way and ejects the image.
 
 Needs macOS 14 or later. Built for Apple silicon and Intel; the Intel build has not been run on an Intel Mac.
 
@@ -73,12 +85,14 @@ The client ID and the sign-in stay on your Mac, in `~/Library/Application Suppor
 
 ## Updating and removing
 
-A new version replaces the old one in Applications. To remove Perch: quit it from Settings, delete the app,
-and if wanted `~/Library/Application Support/Perch` and `~/Library/Logs/Perch`.
+A new version is installed in the same way: download it and open it. It closes the Perch that is running,
+takes its place in Applications and opens. Settings are kept. To remove Perch: quit it from Settings,
+delete the app, and if wanted `~/Library/Application Support/Perch` and `~/Library/Logs/Perch`.
 
 ## More pictures
 
 ![Closed, with a song and the next event](shots/closed.png)
+![Timer](shots/timer.png)
 ![Today](shots/today.png)
 ![Music](shots/music.png)
 ![Shelf](shots/shelf.png)

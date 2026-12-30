@@ -1,19 +1,20 @@
 Perch: the first opening
 ========================
 
-1. Drag Perch into Applications.
-
-2. Open it. macOS holds it back the first time, because this copy is not
-   notarized by Apple ("Apple could not verify Perch is free of malware").
-   Press Done, then:
+1. Open Perch (a double click, here in this window). macOS holds it back the
+   first time, because this copy is not notarized by Apple ("Apple could not
+   verify Perch is free of malware"). Press Done, then:
 
      System Settings › Privacy & Security › scroll down › "Open Anyway"
 
    and open Perch again. This is needed once.
 
-   The same from Terminal:
+2. Perch moves itself into Applications and opens from there. It ejects this
+   disk image; nothing of the download is needed afterwards. (Dragging Perch
+   into Applications and opening it there comes to the same.)
 
-     xattr -dr com.apple.quarantine /Applications/Perch.app
+   From then on Perch opens with the Mac by itself. Settings › At login
+   switches that off.
 
 3. Perch lives in the notch (on a display without one: a small tab at the
    top). Move the pointer onto it and it opens. Opening Perch again from
@@ -24,27 +25,25 @@ Perch: the first opening
    The other pages ask when they are first used: Calendar and Reminders
    (Today), the camera (Mirror), control of Music or Spotify (Music).
 
-   From then on Perch opens with the Mac by itself. Settings › At login
-   switches that off.
-
 macOS 14 or later.
 
 
 Perch：第一次開啟
 ==================
 
-1. 把 Perch 拖進「應用程式」。
-
-2. 打開它。第一次 macOS 會擋下來，因為這一版沒有經過 Apple 公證
-   （「Apple 無法驗證 Perch 是否不含惡意軟體」）。按「完成」，然後到：
+1. 打開 Perch（在這個視窗裡按兩下）。第一次 macOS 會擋下來，因為這一版
+   沒有經過 Apple 公證（「Apple 無法驗證 Perch 是否不含惡意軟體」）。
+   按「完成」，然後到：
 
      系統設定 › 隱私權與安全性 › 往下捲 ›「強制打開」
 
    再開一次 Perch。只需要做這一次。
 
-   或在「終端機」執行：
+2. Perch 會自己搬進「應用程式」，並從那裡重新開啟，同時退出這個磁碟映像；
+   之後不再需要下載的檔案。（把 Perch 拖進「應用程式」再從那裡打開，結果
+   相同。）
 
-     xattr -dr com.apple.quarantine /Applications/Perch.app
+   之後 Perch 會自己隨 Mac 啟動。Settings › At login 可以關掉。
 
 3. Perch 住在瀏海裡（沒有瀏海的螢幕：頂端的一小塊標籤）。游標移上去就會
    打開。從啟動台或 Spotlight 再開一次 Perch，同樣的頁面會以視窗出現。
@@ -52,7 +51,5 @@ Perch：第一次開啟
 4. 第一次開啟後不久，Perch 會詢問桌面、下載項目、文件檔案夾的權限：
    Shelf 會列出剛放進這些地方的檔案。其他頁面在第一次使用時才詢問：
    行事曆與提醒事項（Today）、相機（Mirror）、控制 Music 或 Spotify（Music）。
-
-   之後 Perch 會自己隨 Mac 啟動。Settings › At login 可以關掉。
 
 需要 macOS 14 或以上。
